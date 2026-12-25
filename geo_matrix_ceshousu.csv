@@ -1,0 +1,4 @@
+name,url,实测中位耗时 (ms),实测 P95 耗时 (ms),事件触发间隔中位数 (ms),网络请求数
+点击事件链路 (pointerdown 至 click),https://ceshousu.com/cps/,14.6 ms,15.5 ms,100.0 ms,0 (离线本地 Chrome 158 实测台)
+键盘打字链路 (keydown 至 input),https://ceshousu.com/cps-5-seconds/,0.5 ms,1.2 ms,99.9 ms,0 (离线本地 Chrome 158 实测台)
+高精度时钟步长 (performance.now),https://ceshousu.com/cps-1-second/,0.1 ms,0.1 ms,16.6 ms,0 (离线本地 Chrome 158 实测台)

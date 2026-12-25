@@ -1,0 +1,4995 @@
+{
+  "started_at": "2026-12-11T08:27:33-05:00",
+  "finished_at": "2026-12-11T08:28:02-05:00",
+  "environment": {
+    "os": "Microsoft Windows 11 Pro",
+    "os_build": "26300",
+    "os_version": "10.0.26300",
+    "free_memory_before_chrome_kib": 2507020,
+    "total_visible_memory_kib": 16701428,
+    "cpu": [
+      "Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz"
+    ],
+    "chrome": "Chrome/158.0.8127.108",
+    "chrome_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "python": "3.13.2",
+    "playwright": "1.65.0",
+    "page": {
+      "url": "about:blank",
+      "online": false,
+      "visibility": "visible",
+      "cross_origin_isolated": false
+    },
+    "viewport_css_px": [
+      800,
+      600
+    ],
+    "headless": true
+  },
+  "protocol": {
+    "rounds_per_group": 3,
+    "pairs_per_round": 30,
+    "target_period_ms": 100,
+    "mouse_hold_sleep_ms": 12,
+    "raf_intervals_per_round": 120,
+    "clock_deltas_per_round": 100000,
+    "primary_clock": "performance.now() read at listener entry",
+    "p95": "nearest rank, ceil(0.95*n); aggregate is median of per-round estimates"
+  },
+  "offline_audit": {
+    "browser_http_https_ws_wss_request_sources": 0,
+    "context_page_requests": 0,
+    "proxy": "http://127.0.0.1:1",
+    "audit": "Chrome NetLog URL_REQUEST sources and Playwright context request events",
+    "temporary_directory_removed": true,
+    "tabs": 1
+  },
+  "A_click": {
+    "rounds": [
+      {
+        "events": [
+          {
+            "type": "pointerdown",
+            "listener_ms": 511.69999998807907,
+            "event_ms": 510.7999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 527.1999999880791,
+            "event_ms": 526.6999999880791,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 527.1999999880791,
+            "event_ms": 526.6999999880791,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 610.6999999880791,
+            "event_ms": 610.3999999761581,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 625,
+            "event_ms": 624.7999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 625,
+            "event_ms": 624.7999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 710.5,
+            "event_ms": 710.1999999880791,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 724.2999999821186,
+            "event_ms": 724.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 724.3999999761581,
+            "event_ms": 724.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 810.5,
+            "event_ms": 810.1999999880791,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 824.5999999940395,
+            "event_ms": 824.1999999880791,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 824.6999999880791,
+            "event_ms": 824.1999999880791,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 911.1999999880791,
+            "event_ms": 910.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 926.5,
+            "event_ms": 926.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 926.5999999940395,
+            "event_ms": 926.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 1010.5999999940395,
+            "event_ms": 1010.3999999761581,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 1025.0999999940395,
+            "event_ms": 1024.7999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 1025.0999999940395,
+            "event_ms": 1024.7999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 1110.5,
+            "event_ms": 1110,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 1124.8999999761581,
+            "event_ms": 1124.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 1124.8999999761581,
+            "event_ms": 1124.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 1210.699999988079,
+            "event_ms": 1210.3999999761581,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 1225.199999988079,
+            "event_ms": 1224.8999999761581,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 1225.2999999821186,
+            "event_ms": 1224.8999999761581,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 1310.2999999821186,
+            "event_ms": 1309.8999999761581,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 1324.699999988079,
+            "event_ms": 1324.2999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 1324.7999999821186,
+            "event_ms": 1324.2999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 1410.7999999821186,
+            "event_ms": 1410.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 1425.699999988079,
+            "event_ms": 1425.2999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 1425.7999999821186,
+            "event_ms": 1425.2999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 1510.2999999821186,
+            "event_ms": 1510,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 1524.5,
+            "event_ms": 1524.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 1524.5,
+            "event_ms": 1524.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 1611.5999999940395,
+            "event_ms": 1611.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 1626.3999999761581,
+            "event_ms": 1626,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 1626.3999999761581,
+            "event_ms": 1626,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 1710.5999999940395,
+            "event_ms": 1710.2999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 1724.699999988079,
+            "event_ms": 1724.3999999761581,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 1724.699999988079,
+            "event_ms": 1724.3999999761581,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 1811.0999999940395,
+            "event_ms": 1810.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 1825.5,
+            "event_ms": 1825.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 1825.5,
+            "event_ms": 1825.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 1910.8999999761581,
+            "event_ms": 1910.3999999761581,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 1925.3999999761581,
+            "event_ms": 1925,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 1925.3999999761581,
+            "event_ms": 1925,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 2011,
+            "event_ms": 2010.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 2025.0999999940395,
+            "event_ms": 2024.7999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 2025.0999999940395,
+            "event_ms": 2024.7999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 2110.5999999940395,
+            "event_ms": 2110.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 2126.199999988079,
+            "event_ms": 2126,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 2126.2999999821186,
+            "event_ms": 2126,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 2210.699999988079,
+            "event_ms": 2210.2999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 2225.2999999821186,
+            "event_ms": 2225.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 2225.399999976158,
+            "event_ms": 2225.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 2310.699999988079,
+            "event_ms": 2310.2999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 2324.5999999940395,
+            "event_ms": 2324.2999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 2324.699999988079,
+            "event_ms": 2324.2999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 2412.0999999940395,
+            "event_ms": 2411.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 2426.699999988079,
+            "event_ms": 2426.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 2426.7999999821186,
+            "event_ms": 2426.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 2510.399999976158,
+            "event_ms": 2510,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 2525.0999999940395,
+            "event_ms": 2524.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 2525.199999988079,
+            "event_ms": 2524.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 2610.399999976158,
+            "event_ms": 2610,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 2624.899999976158,
+            "event_ms": 2624.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 2625,
+            "event_ms": 2624.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 2710.5,
+            "event_ms": 2710.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 2725,
+            "event_ms": 2724.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 2725.0999999940395,
+            "event_ms": 2724.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 2810.399999976158,
+            "event_ms": 2810,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 2824.2999999821186,
+            "event_ms": 2824.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 2824.2999999821186,
+            "event_ms": 2824.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 2911,
+            "event_ms": 2910.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 2926,
+            "event_ms": 2925.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 2926,
+            "event_ms": 2925.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 3010.899999976158,
+            "event_ms": 3010.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 3025.699999988079,
+            "event_ms": 3025.2999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 3025.699999988079,
+            "event_ms": 3025.2999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 3111.199999988079,
+            "event_ms": 3110.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 3126.0999999940395,
+            "event_ms": 3125.7999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 3126.199999988079,
+            "event_ms": 3125.7999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 3210.699999988079,
+            "event_ms": 3210.2999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 3224.699999988079,
+            "event_ms": 3224.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 3224.7999999821186,
+            "event_ms": 3224.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 3310.2999999821186,
+            "event_ms": 3309.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 3325.0999999940395,
+            "event_ms": 3324.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 3325.0999999940395,
+            "event_ms": 3324.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 3410.399999976158,
+            "event_ms": 3410,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 3425,
+            "event_ms": 3424.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 3425,
+            "event_ms": 3424.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          }
+        ],
+        "pointerdown_to_click": {
+          "n": 30,
+          "median_ms": 14.599999994039536,
+          "p95_ms": 15.5
+        },
+        "pointerdown_interval": {
+          "n": 29,
+          "median_ms": 100.0,
+          "p95_ms": 101.30000001192093
+        },
+        "click_interval": {
+          "n": 29,
+          "median_ms": 99.80000001192093,
+          "p95_ms": 101.90000000596046
+        }
+      },
+      {
+        "events": [
+          {
+            "type": "pointerdown",
+            "listener_ms": 3496.0999999940395,
+            "event_ms": 3495.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 3510.2999999821186,
+            "event_ms": 3510,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 3510.2999999821186,
+            "event_ms": 3510,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 3596.2999999821186,
+            "event_ms": 3595.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 3610.7999999821186,
+            "event_ms": 3610.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 3610.7999999821186,
+            "event_ms": 3610.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 3696.699999988079,
+            "event_ms": 3695.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 3711.5999999940395,
+            "event_ms": 3711.2999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 3711.5999999940395,
+            "event_ms": 3711.2999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 3795.7999999821186,
+            "event_ms": 3795.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 3810.2999999821186,
+            "event_ms": 3810,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 3810.2999999821186,
+            "event_ms": 3810,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 3896.0999999940395,
+            "event_ms": 3895.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 3910.399999976158,
+            "event_ms": 3910.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 3910.399999976158,
+            "event_ms": 3910.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 3997.5999999940395,
+            "event_ms": 3997,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 4012.0999999940395,
+            "event_ms": 4011.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 4012.0999999940395,
+            "event_ms": 4011.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 4096.199999988079,
+            "event_ms": 4095.7999999821186,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 4111.0999999940395,
+            "event_ms": 4110.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 4111.0999999940395,
+            "event_ms": 4110.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 4195.899999976158,
+            "event_ms": 4195.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 4211.299999982119,
+            "event_ms": 4211,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 4211.299999982119,
+            "event_ms": 4211,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 4295.899999976158,
+            "event_ms": 4295.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 4310.5,
+            "event_ms": 4310.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 4310.5,
+            "event_ms": 4310.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 4396.299999982119,
+            "event_ms": 4395.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 4411.199999988079,
+            "event_ms": 4410.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 4411.199999988079,
+            "event_ms": 4410.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 4496.5999999940395,
+            "event_ms": 4496.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 4511.699999988079,
+            "event_ms": 4511.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 4511.699999988079,
+            "event_ms": 4511.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 4596,
+            "event_ms": 4595.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 4611,
+            "event_ms": 4610.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 4611,
+            "event_ms": 4610.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 4696.0999999940395,
+            "event_ms": 4695.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 4711,
+            "event_ms": 4710.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 4711.0999999940395,
+            "event_ms": 4710.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 4796.899999976158,
+            "event_ms": 4795.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 4812.0999999940395,
+            "event_ms": 4811.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 4812.0999999940395,
+            "event_ms": 4811.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 4896.299999982119,
+            "event_ms": 4895.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 4910.5,
+            "event_ms": 4910.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 4910.5999999940395,
+            "event_ms": 4910.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 4996.199999988079,
+            "event_ms": 4995.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 5011.5,
+            "event_ms": 5011.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 5011.5,
+            "event_ms": 5011.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 5096,
+            "event_ms": 5095.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 5110.299999982119,
+            "event_ms": 5110,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 5110.299999982119,
+            "event_ms": 5110,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 5196.399999976158,
+            "event_ms": 5196,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 5211.799999982119,
+            "event_ms": 5211.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 5211.899999976158,
+            "event_ms": 5211.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 5295.799999982119,
+            "event_ms": 5295.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 5310.699999988079,
+            "event_ms": 5310.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 5310.699999988079,
+            "event_ms": 5310.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 5396.199999988079,
+            "event_ms": 5395.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 5410.799999982119,
+            "event_ms": 5410.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 5410.899999976158,
+            "event_ms": 5410.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 5496.199999988079,
+            "event_ms": 5495.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 5510.299999982119,
+            "event_ms": 5510,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 5510.299999982119,
+            "event_ms": 5510,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 5595.799999982119,
+            "event_ms": 5595.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 5610.5,
+            "event_ms": 5610.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 5610.5999999940395,
+            "event_ms": 5610.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 5696.399999976158,
+            "event_ms": 5695.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 5712.299999982119,
+            "event_ms": 5711.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 5712.399999976158,
+            "event_ms": 5711.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 5795.799999982119,
+            "event_ms": 5795.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 5810.799999982119,
+            "event_ms": 5810.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 5810.899999976158,
+            "event_ms": 5810.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 5897.0999999940395,
+            "event_ms": 5896,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 5912.0999999940395,
+            "event_ms": 5911.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 5912.0999999940395,
+            "event_ms": 5911.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 5996.799999982119,
+            "event_ms": 5996.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 6011.699999988079,
+            "event_ms": 6011.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 6011.699999988079,
+            "event_ms": 6011.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 6095.5999999940395,
+            "event_ms": 6095.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 6109.899999976158,
+            "event_ms": 6109.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 6109.899999976158,
+            "event_ms": 6109.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 6196,
+            "event_ms": 6195.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 6210.0999999940395,
+            "event_ms": 6209.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 6210.0999999940395,
+            "event_ms": 6209.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 6296.5999999940395,
+            "event_ms": 6296.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 6311.699999988079,
+            "event_ms": 6311.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 6311.699999988079,
+            "event_ms": 6311.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 6396.199999988079,
+            "event_ms": 6395.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 6410.5999999940395,
+            "event_ms": 6410.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 6410.5999999940395,
+            "event_ms": 6410.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          }
+        ],
+        "pointerdown_to_click": {
+          "n": 30,
+          "median_ms": 14.900000005960464,
+          "p95_ms": 15.5
+        },
+        "pointerdown_interval": {
+          "n": 29,
+          "median_ms": 100.0,
+          "p95_ms": 101.30000001192093
+        },
+        "click_interval": {
+          "n": 29,
+          "median_ms": 100.19999998807907,
+          "p95_ms": 101.7000000178814
+        }
+      },
+      {
+        "events": [
+          {
+            "type": "pointerdown",
+            "listener_ms": 6455.299999982119,
+            "event_ms": 6454.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 6469.799999982119,
+            "event_ms": 6469.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 6469.799999982119,
+            "event_ms": 6469.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 6556,
+            "event_ms": 6555.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 6571.199999988079,
+            "event_ms": 6570.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 6571.199999988079,
+            "event_ms": 6570.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 6655.199999988079,
+            "event_ms": 6654.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 6669.299999982119,
+            "event_ms": 6669,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 6669.299999982119,
+            "event_ms": 6669,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 6755.0999999940395,
+            "event_ms": 6754.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 6769.699999988079,
+            "event_ms": 6769.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 6769.699999988079,
+            "event_ms": 6769.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 6855.199999988079,
+            "event_ms": 6854.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 6870,
+            "event_ms": 6869.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 6870,
+            "event_ms": 6869.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 6955.299999982119,
+            "event_ms": 6954.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 6970.899999976158,
+            "event_ms": 6970.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 6970.899999976158,
+            "event_ms": 6970.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 7055.299999982119,
+            "event_ms": 7054.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 7069.899999976158,
+            "event_ms": 7069.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 7069.899999976158,
+            "event_ms": 7069.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 7155.899999976158,
+            "event_ms": 7155.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 7170.699999988079,
+            "event_ms": 7170.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 7170.699999988079,
+            "event_ms": 7170.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 7255,
+            "event_ms": 7254.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 7270.199999988079,
+            "event_ms": 7269.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 7270.199999988079,
+            "event_ms": 7269.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 7355.199999988079,
+            "event_ms": 7354.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 7369.399999976158,
+            "event_ms": 7369.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 7369.399999976158,
+            "event_ms": 7369.0999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 7454.899999976158,
+            "event_ms": 7454.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 7469.199999988079,
+            "event_ms": 7468.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 7469.199999988079,
+            "event_ms": 7468.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 7555,
+            "event_ms": 7554.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 7569.0999999940395,
+            "event_ms": 7568.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 7569.0999999940395,
+            "event_ms": 7568.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 7655.299999982119,
+            "event_ms": 7654.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 7670.5,
+            "event_ms": 7670,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 7670.5,
+            "event_ms": 7670,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 7755.199999988079,
+            "event_ms": 7754.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 7770.0999999940395,
+            "event_ms": 7769.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 7770.0999999940395,
+            "event_ms": 7769.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 7855,
+            "event_ms": 7854.5999999940395,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 7868.699999988079,
+            "event_ms": 7868.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 7868.799999982119,
+            "event_ms": 7868.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 7955.5,
+            "event_ms": 7955,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 7970.199999988079,
+            "event_ms": 7969.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 7970.299999982119,
+            "event_ms": 7969.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 8054.899999976158,
+            "event_ms": 8054.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 8069.399999976158,
+            "event_ms": 8069,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 8069.399999976158,
+            "event_ms": 8069,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 8155.699999988079,
+            "event_ms": 8155.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 8170.5,
+            "event_ms": 8170.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 8170.5,
+            "event_ms": 8170.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 8255.59999999404,
+            "event_ms": 8255.09999999404,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 8270.299999982119,
+            "event_ms": 8269.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 8270.299999982119,
+            "event_ms": 8269.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 8354.899999976158,
+            "event_ms": 8354.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 8369.09999999404,
+            "event_ms": 8368.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 8369.09999999404,
+            "event_ms": 8368.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 8455.09999999404,
+            "event_ms": 8454.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 8469.799999982119,
+            "event_ms": 8469.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 8469.799999982119,
+            "event_ms": 8469.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 8554.899999976158,
+            "event_ms": 8554.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 8570,
+            "event_ms": 8569.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 8570.09999999404,
+            "event_ms": 8569.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 8654.799999982119,
+            "event_ms": 8654.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 8669.399999976158,
+            "event_ms": 8669,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 8669.399999976158,
+            "event_ms": 8669,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 8754.899999976158,
+            "event_ms": 8754.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 8769.299999982119,
+            "event_ms": 8769.09999999404,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 8769.299999982119,
+            "event_ms": 8769.09999999404,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 8855.899999976158,
+            "event_ms": 8855.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 8869.899999976158,
+            "event_ms": 8869.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 8869.899999976158,
+            "event_ms": 8869.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 8955.399999976158,
+            "event_ms": 8955,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 8969.699999988079,
+            "event_ms": 8969.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 8969.799999982119,
+            "event_ms": 8969.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 9055.199999988079,
+            "event_ms": 9054.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 9069.799999982119,
+            "event_ms": 9069.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 9069.799999982119,
+            "event_ms": 9069.5,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 9155,
+            "event_ms": 9154.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 9170.199999988079,
+            "event_ms": 9169.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 9170.299999982119,
+            "event_ms": 9169.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 9255.59999999404,
+            "event_ms": 9255.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 9270.09999999404,
+            "event_ms": 9269.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 9270.09999999404,
+            "event_ms": 9269.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerdown",
+            "listener_ms": 9354.899999976158,
+            "event_ms": 9354.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "pointerup",
+            "listener_ms": 9369.199999988079,
+            "event_ms": 9368.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          },
+          {
+            "type": "click",
+            "listener_ms": 9369.199999988079,
+            "event_ms": 9368.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": null
+          }
+        ],
+        "pointerdown_to_click": {
+          "n": 30,
+          "median_ms": 14.599999994039536,
+          "p95_ms": 15.299999982118607
+        },
+        "pointerdown_interval": {
+          "n": 29,
+          "median_ms": 99.90000000596046,
+          "p95_ms": 100.80000001192093
+        },
+        "click_interval": {
+          "n": 29,
+          "median_ms": 99.90000000596046,
+          "p95_ms": 101.40000000596046
+        }
+      }
+    ],
+    "median_of_rounds": {
+      "pointerdown_to_click": {
+        "median_ms": 14.599999994039536,
+        "p95_ms": 15.5
+      },
+      "pointerdown_interval": {
+        "median_ms": 100.0,
+        "p95_ms": 101.30000001192093
+      },
+      "click_interval": {
+        "median_ms": 99.90000000596046,
+        "p95_ms": 101.7000000178814
+      }
+    }
+  },
+  "B_typing": {
+    "rounds": [
+      {
+        "events": [
+          {
+            "type": "keydown",
+            "listener_ms": 9412.799999982119,
+            "event_ms": 9412.299999982119,
+            "trusted": true,
+            "key": "a",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 9413.899999976158,
+            "event_ms": 9413.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": "a"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 9512.5,
+            "event_ms": 9512.09999999404,
+            "trusted": true,
+            "key": "b",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 9513.899999976158,
+            "event_ms": 9513.5,
+            "trusted": true,
+            "key": null,
+            "data": "b"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 9611.699999988079,
+            "event_ms": 9611.5,
+            "trusted": true,
+            "key": "c",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 9612.299999982119,
+            "event_ms": 9612.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": "c"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 9712,
+            "event_ms": 9711.699999988079,
+            "trusted": true,
+            "key": "d",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 9712.59999999404,
+            "event_ms": 9712.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": "d"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 9812.09999999404,
+            "event_ms": 9811.899999976158,
+            "trusted": true,
+            "key": "e",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 9812.5,
+            "event_ms": 9812.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": "e"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 9911.899999976158,
+            "event_ms": 9911.699999988079,
+            "trusted": true,
+            "key": "f",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 9912.5,
+            "event_ms": 9912.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": "f"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 10012.399999976158,
+            "event_ms": 10012,
+            "trusted": true,
+            "key": "g",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 10013.199999988079,
+            "event_ms": 10013.09999999404,
+            "trusted": true,
+            "key": null,
+            "data": "g"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 10111.799999982119,
+            "event_ms": 10111.59999999404,
+            "trusted": true,
+            "key": "h",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 10112.399999976158,
+            "event_ms": 10112.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": "h"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 10211.799999982119,
+            "event_ms": 10211.5,
+            "trusted": true,
+            "key": "i",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 10212.399999976158,
+            "event_ms": 10212.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": "i"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 10312.199999988079,
+            "event_ms": 10312,
+            "trusted": true,
+            "key": "j",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 10313.5,
+            "event_ms": 10313.09999999404,
+            "trusted": true,
+            "key": null,
+            "data": "j"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 10411.799999982119,
+            "event_ms": 10411.59999999404,
+            "trusted": true,
+            "key": "k",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 10412.5,
+            "event_ms": 10412.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": "k"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 10512.399999976158,
+            "event_ms": 10512.09999999404,
+            "trusted": true,
+            "key": "l",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 10512.899999976158,
+            "event_ms": 10512.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": "l"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 10612.09999999404,
+            "event_ms": 10611.799999982119,
+            "trusted": true,
+            "key": "m",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 10612.5,
+            "event_ms": 10612.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": "m"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 10711.899999976158,
+            "event_ms": 10711.59999999404,
+            "trusted": true,
+            "key": "n",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 10712.5,
+            "event_ms": 10712.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": "n"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 10812.399999976158,
+            "event_ms": 10812,
+            "trusted": true,
+            "key": "o",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 10813,
+            "event_ms": 10812.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": "o"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 10912.299999982119,
+            "event_ms": 10912,
+            "trusted": true,
+            "key": "p",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 10912.799999982119,
+            "event_ms": 10912.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": "p"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 11012,
+            "event_ms": 11011.699999988079,
+            "trusted": true,
+            "key": "q",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 11012.699999988079,
+            "event_ms": 11012.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": "q"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 11112.5,
+            "event_ms": 11112.09999999404,
+            "trusted": true,
+            "key": "r",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 11114,
+            "event_ms": 11113.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": "r"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 11212.199999988079,
+            "event_ms": 11211.899999976158,
+            "trusted": true,
+            "key": "s",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 11212.899999976158,
+            "event_ms": 11212.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": "s"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 11312.199999988079,
+            "event_ms": 11312,
+            "trusted": true,
+            "key": "t",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 11312.899999976158,
+            "event_ms": 11312.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": "t"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 11411.899999976158,
+            "event_ms": 11411.699999988079,
+            "trusted": true,
+            "key": "u",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 11412.5,
+            "event_ms": 11412.5,
+            "trusted": true,
+            "key": null,
+            "data": "u"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 11511.799999982119,
+            "event_ms": 11511.5,
+            "trusted": true,
+            "key": "v",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 11512.5,
+            "event_ms": 11512.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": "v"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 11612.399999976158,
+            "event_ms": 11612.199999988079,
+            "trusted": true,
+            "key": "w",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 11613.09999999404,
+            "event_ms": 11613,
+            "trusted": true,
+            "key": null,
+            "data": "w"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 11712.399999976158,
+            "event_ms": 11712,
+            "trusted": true,
+            "key": "x",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 11713.199999988079,
+            "event_ms": 11713.09999999404,
+            "trusted": true,
+            "key": null,
+            "data": "x"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 11811.899999976158,
+            "event_ms": 11811.699999988079,
+            "trusted": true,
+            "key": "y",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 11812.5,
+            "event_ms": 11812.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": "y"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 11911.699999988079,
+            "event_ms": 11911.5,
+            "trusted": true,
+            "key": "z",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 11912.299999982119,
+            "event_ms": 11912.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": "z"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 12012.09999999404,
+            "event_ms": 12011.799999982119,
+            "trusted": true,
+            "key": "a",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 12012.399999976158,
+            "event_ms": 12012.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": "a"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 12111.699999988079,
+            "event_ms": 12111.5,
+            "trusted": true,
+            "key": "b",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 12112.09999999404,
+            "event_ms": 12112,
+            "trusted": true,
+            "key": null,
+            "data": "b"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 12211.899999976158,
+            "event_ms": 12211.59999999404,
+            "trusted": true,
+            "key": "c",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 12212.199999988079,
+            "event_ms": 12212.09999999404,
+            "trusted": true,
+            "key": null,
+            "data": "c"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 12312.399999976158,
+            "event_ms": 12312,
+            "trusted": true,
+            "key": "d",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 12312.799999982119,
+            "event_ms": 12312.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": "d"
+          }
+        ],
+        "text": "abcdefghijklmnopqrstuvwxyzabcd",
+        "characters": 30,
+        "nominal_window_ms": 3000,
+        "nominal_cpm": 600,
+        "nominal_wpm": 120,
+        "keydown_to_input": {
+          "n": 30,
+          "median_ms": 0.6000000238418579,
+          "p95_ms": 1.399999976158142
+        },
+        "keydown_interval": {
+          "n": 29,
+          "median_ms": 99.90000000596046,
+          "p95_ms": 100.59999999403954
+        }
+      },
+      {
+        "events": [
+          {
+            "type": "keydown",
+            "listener_ms": 12449.299999982119,
+            "event_ms": 12449.09999999404,
+            "trusted": true,
+            "key": "a",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 12449.699999988079,
+            "event_ms": 12449.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": "a"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 12549.399999976158,
+            "event_ms": 12549.199999988079,
+            "trusted": true,
+            "key": "b",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 12550,
+            "event_ms": 12549.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": "b"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 12649.59999999404,
+            "event_ms": 12649.199999988079,
+            "trusted": true,
+            "key": "c",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 12650.09999999404,
+            "event_ms": 12650,
+            "trusted": true,
+            "key": null,
+            "data": "c"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 12749.899999976158,
+            "event_ms": 12749.5,
+            "trusted": true,
+            "key": "d",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 12750.5,
+            "event_ms": 12750.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": "d"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 12849.399999976158,
+            "event_ms": 12849.09999999404,
+            "trusted": true,
+            "key": "e",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 12849.899999976158,
+            "event_ms": 12849.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": "e"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 12949.399999976158,
+            "event_ms": 12949.09999999404,
+            "trusted": true,
+            "key": "f",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 12949.799999982119,
+            "event_ms": 12949.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": "f"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 13049.899999976158,
+            "event_ms": 13049.399999976158,
+            "trusted": true,
+            "key": "g",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 13051.399999976158,
+            "event_ms": 13051.09999999404,
+            "trusted": true,
+            "key": null,
+            "data": "g"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 13150.199999988079,
+            "event_ms": 13149.699999988079,
+            "trusted": true,
+            "key": "h",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 13150.699999988079,
+            "event_ms": 13150.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": "h"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 13249.299999982119,
+            "event_ms": 13249,
+            "trusted": true,
+            "key": "i",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 13249.59999999404,
+            "event_ms": 13249.5,
+            "trusted": true,
+            "key": null,
+            "data": "i"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 13349.299999982119,
+            "event_ms": 13349.09999999404,
+            "trusted": true,
+            "key": "j",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 13349.699999988079,
+            "event_ms": 13349.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": "j"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 13449.5,
+            "event_ms": 13449.199999988079,
+            "trusted": true,
+            "key": "k",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 13450,
+            "event_ms": 13449.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": "k"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 13549.399999976158,
+            "event_ms": 13549.199999988079,
+            "trusted": true,
+            "key": "l",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 13550,
+            "event_ms": 13549.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": "l"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 13651.5,
+            "event_ms": 13651.09999999404,
+            "trusted": true,
+            "key": "m",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 13652.199999988079,
+            "event_ms": 13652,
+            "trusted": true,
+            "key": null,
+            "data": "m"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 13749.09999999404,
+            "event_ms": 13748.899999976158,
+            "trusted": true,
+            "key": "n",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 13749.59999999404,
+            "event_ms": 13749.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": "n"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 13849.5,
+            "event_ms": 13849.199999988079,
+            "trusted": true,
+            "key": "o",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 13850,
+            "event_ms": 13849.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": "o"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 13949.399999976158,
+            "event_ms": 13949.199999988079,
+            "trusted": true,
+            "key": "p",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 13949.899999976158,
+            "event_ms": 13949.699999988079,
+            "trusted": true,
+            "key": null,
+            "data": "p"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 14049.199999988079,
+            "event_ms": 14048.899999976158,
+            "trusted": true,
+            "key": "q",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 14049.5,
+            "event_ms": 14049.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": "q"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 14149.299999982119,
+            "event_ms": 14149.09999999404,
+            "trusted": true,
+            "key": "r",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 14149.59999999404,
+            "event_ms": 14149.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": "r"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 14249.59999999404,
+            "event_ms": 14249.299999982119,
+            "trusted": true,
+            "key": "s",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 14250.09999999404,
+            "event_ms": 14250,
+            "trusted": true,
+            "key": null,
+            "data": "s"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 14349.799999982119,
+            "event_ms": 14349.5,
+            "trusted": true,
+            "key": "t",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 14350.5,
+            "event_ms": 14350.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": "t"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 14449.59999999404,
+            "event_ms": 14449.299999982119,
+            "trusted": true,
+            "key": "u",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 14450.799999982119,
+            "event_ms": 14450.5,
+            "trusted": true,
+            "key": null,
+            "data": "u"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 14549.59999999404,
+            "event_ms": 14549.399999976158,
+            "trusted": true,
+            "key": "v",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 14550.09999999404,
+            "event_ms": 14550,
+            "trusted": true,
+            "key": null,
+            "data": "v"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 14649.59999999404,
+            "event_ms": 14649.299999982119,
+            "trusted": true,
+            "key": "w",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 14650.199999988079,
+            "event_ms": 14650,
+            "trusted": true,
+            "key": null,
+            "data": "w"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 14749.699999988079,
+            "event_ms": 14749.399999976158,
+            "trusted": true,
+            "key": "x",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 14750.09999999404,
+            "event_ms": 14750.09999999404,
+            "trusted": true,
+            "key": null,
+            "data": "x"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 14849.899999976158,
+            "event_ms": 14849.5,
+            "trusted": true,
+            "key": "y",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 14850.399999976158,
+            "event_ms": 14850.199999988079,
+            "trusted": true,
+            "key": null,
+            "data": "y"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 14949.199999988079,
+            "event_ms": 14949,
+            "trusted": true,
+            "key": "z",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 14949.59999999404,
+            "event_ms": 14949.5,
+            "trusted": true,
+            "key": null,
+            "data": "z"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 15049.799999982119,
+            "event_ms": 15049.399999976158,
+            "trusted": true,
+            "key": "a",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 15050.399999976158,
+            "event_ms": 15050.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": "a"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 15149.5,
+            "event_ms": 15149.09999999404,
+            "trusted": true,
+            "key": "b",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 15150,
+            "event_ms": 15149.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": "b"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 15249.59999999404,
+            "event_ms": 15249.199999988079,
+            "trusted": true,
+            "key": "c",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 15250.09999999404,
+            "event_ms": 15249.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": "c"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 15349.5,
+            "event_ms": 15349.199999988079,
+            "trusted": true,
+            "key": "d",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 15350.09999999404,
+            "event_ms": 15349.799999982119,
+            "trusted": true,
+            "key": null,
+            "data": "d"
+          }
+        ],
+        "text": "abcdefghijklmnopqrstuvwxyzabcd",
+        "characters": 30,
+        "nominal_window_ms": 3000,
+        "nominal_cpm": 600,
+        "nominal_wpm": 120,
+        "keydown_to_input": {
+          "n": 30,
+          "median_ms": 0.5,
+          "p95_ms": 1.199999988079071
+        },
+        "keydown_interval": {
+          "n": 29,
+          "median_ms": 100.09999999403954,
+          "p95_ms": 100.59999999403954
+        }
+      },
+      {
+        "events": [
+          {
+            "type": "keydown",
+            "listener_ms": 15488.199999988079,
+            "event_ms": 15487.899999976158,
+            "trusted": true,
+            "key": "a",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 15488.5,
+            "event_ms": 15488.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": "a"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 15588.5,
+            "event_ms": 15588.09999999404,
+            "trusted": true,
+            "key": "b",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 15589.199999988079,
+            "event_ms": 15589,
+            "trusted": true,
+            "key": null,
+            "data": "b"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 15688.59999999404,
+            "event_ms": 15688.199999988079,
+            "trusted": true,
+            "key": "c",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 15689.199999988079,
+            "event_ms": 15689.09999999404,
+            "trusted": true,
+            "key": null,
+            "data": "c"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 15788.09999999404,
+            "event_ms": 15787.799999982119,
+            "trusted": true,
+            "key": "d",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 15788.699999988079,
+            "event_ms": 15788.5,
+            "trusted": true,
+            "key": null,
+            "data": "d"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 15888,
+            "event_ms": 15887.799999982119,
+            "trusted": true,
+            "key": "e",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 15888.399999976158,
+            "event_ms": 15888.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": "e"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 15988.299999982119,
+            "event_ms": 15988,
+            "trusted": true,
+            "key": "f",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 15988.699999988079,
+            "event_ms": 15988.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": "f"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 16087.799999982119,
+            "event_ms": 16087.5,
+            "trusted": true,
+            "key": "g",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 16088.299999982119,
+            "event_ms": 16088,
+            "trusted": true,
+            "key": null,
+            "data": "g"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 16188.199999988079,
+            "event_ms": 16187.799999982119,
+            "trusted": true,
+            "key": "h",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 16188.699999988079,
+            "event_ms": 16188.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": "h"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 16288,
+            "event_ms": 16287.699999988079,
+            "trusted": true,
+            "key": "i",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 16288.399999976158,
+            "event_ms": 16288.299999982119,
+            "trusted": true,
+            "key": null,
+            "data": "i"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 16387.899999976158,
+            "event_ms": 16387.69999998808,
+            "trusted": true,
+            "key": "j",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 16388.29999998212,
+            "event_ms": 16388.19999998808,
+            "trusted": true,
+            "key": null,
+            "data": "j"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 16489.5,
+            "event_ms": 16489.09999999404,
+            "trusted": true,
+            "key": "k",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 16489.899999976158,
+            "event_ms": 16489.899999976158,
+            "trusted": true,
+            "key": null,
+            "data": "k"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 16588.09999999404,
+            "event_ms": 16587.899999976158,
+            "trusted": true,
+            "key": "l",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 16588.5,
+            "event_ms": 16588.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": "l"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 16688.5,
+            "event_ms": 16688.09999999404,
+            "trusted": true,
+            "key": "m",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 16689.29999998212,
+            "event_ms": 16689,
+            "trusted": true,
+            "key": null,
+            "data": "m"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 16788.29999998212,
+            "event_ms": 16788,
+            "trusted": true,
+            "key": "n",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 16788.59999999404,
+            "event_ms": 16788.5,
+            "trusted": true,
+            "key": null,
+            "data": "n"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 16888.19999998808,
+            "event_ms": 16888,
+            "trusted": true,
+            "key": "o",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 16888.59999999404,
+            "event_ms": 16888.5,
+            "trusted": true,
+            "key": null,
+            "data": "o"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 16988.09999999404,
+            "event_ms": 16987.899999976158,
+            "trusted": true,
+            "key": "p",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 16988.5,
+            "event_ms": 16988.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": "p"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 17088.09999999404,
+            "event_ms": 17088,
+            "trusted": true,
+            "key": "q",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 17088.59999999404,
+            "event_ms": 17088.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": "q"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 17187.899999976158,
+            "event_ms": 17187.69999998808,
+            "trusted": true,
+            "key": "r",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 17188.29999998212,
+            "event_ms": 17188.19999998808,
+            "trusted": true,
+            "key": null,
+            "data": "r"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 17287.79999998212,
+            "event_ms": 17287.59999999404,
+            "trusted": true,
+            "key": "s",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 17288.29999998212,
+            "event_ms": 17288.19999998808,
+            "trusted": true,
+            "key": null,
+            "data": "s"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 17388.29999998212,
+            "event_ms": 17387.79999998212,
+            "trusted": true,
+            "key": "t",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 17388.79999998212,
+            "event_ms": 17388.69999998808,
+            "trusted": true,
+            "key": null,
+            "data": "t"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 17488,
+            "event_ms": 17487.79999998212,
+            "trusted": true,
+            "key": "u",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 17488.59999999404,
+            "event_ms": 17488.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": "u"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 17587.69999998808,
+            "event_ms": 17587.399999976158,
+            "trusted": true,
+            "key": "v",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 17588.09999999404,
+            "event_ms": 17588,
+            "trusted": true,
+            "key": null,
+            "data": "v"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 17687.69999998808,
+            "event_ms": 17687.5,
+            "trusted": true,
+            "key": "w",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 17688,
+            "event_ms": 17688,
+            "trusted": true,
+            "key": null,
+            "data": "w"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 17788,
+            "event_ms": 17787.59999999404,
+            "trusted": true,
+            "key": "x",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 17788.399999976158,
+            "event_ms": 17788.19999998808,
+            "trusted": true,
+            "key": null,
+            "data": "x"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 17888.19999998808,
+            "event_ms": 17888,
+            "trusted": true,
+            "key": "y",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 17888.69999998808,
+            "event_ms": 17888.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": "y"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 17988.19999998808,
+            "event_ms": 17987.899999976158,
+            "trusted": true,
+            "key": "z",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 17988.79999998212,
+            "event_ms": 17988.59999999404,
+            "trusted": true,
+            "key": null,
+            "data": "z"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 18088.29999998212,
+            "event_ms": 18087.899999976158,
+            "trusted": true,
+            "key": "a",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 18088.899999976158,
+            "event_ms": 18088.69999998808,
+            "trusted": true,
+            "key": null,
+            "data": "a"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 18187.69999998808,
+            "event_ms": 18187.399999976158,
+            "trusted": true,
+            "key": "b",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 18188.09999999404,
+            "event_ms": 18188,
+            "trusted": true,
+            "key": null,
+            "data": "b"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 18288.09999999404,
+            "event_ms": 18287.79999998212,
+            "trusted": true,
+            "key": "c",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 18288.5,
+            "event_ms": 18288.399999976158,
+            "trusted": true,
+            "key": null,
+            "data": "c"
+          },
+          {
+            "type": "keydown",
+            "listener_ms": 18387.899999976158,
+            "event_ms": 18387.59999999404,
+            "trusted": true,
+            "key": "d",
+            "data": null
+          },
+          {
+            "type": "input",
+            "listener_ms": 18388.5,
+            "event_ms": 18388.29999998212,
+            "trusted": true,
+            "key": null,
+            "data": "d"
+          }
+        ],
+        "text": "abcdefghijklmnopqrstuvwxyzabcd",
+        "characters": 30,
+        "nominal_window_ms": 3000,
+        "nominal_cpm": 600,
+        "nominal_wpm": 120,
+        "keydown_to_input": {
+          "n": 30,
+          "median_ms": 0.4000000059604645,
+          "p95_ms": 0.699999988079071
+        },
+        "keydown_interval": {
+          "n": 29,
+          "median_ms": 99.90000000596046,
+          "p95_ms": 100.5
+        }
+      }
+    ],
+    "median_of_rounds": {
+      "keydown_to_input": {
+        "median_ms": 0.5,
+        "p95_ms": 1.199999988079071
+      },
+      "keydown_interval": {
+        "median_ms": 99.90000000596046,
+        "p95_ms": 100.59999999403954
+      }
+    },
+    "nominal_cpm": 600,
+    "nominal_wpm": 120
+  },
+  "C_clock": {
+    "rounds": [
+      {
+        "positive_steps_ms": [
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.29999998211860657,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.20000001788139343,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552
+        ],
+        "zero_steps": 99771,
+        "negative_steps": 0,
+        "raf_timestamps_ms": [
+          18516.628,
+          18533.4,
+          18549.9,
+          18566.7,
+          18583,
+          18599.7,
+          18616.2,
+          18633,
+          18650,
+          18666.4,
+          18682.9,
+          18699.6,
+          18716.7,
+          18733.3,
+          18749.8,
+          18766.3,
+          18782.9,
+          18799.9,
+          18816.2,
+          18849.9,
+          18866.4,
+          18883,
+          18899.6,
+          18916.2,
+          18933.2,
+          18949.8,
+          18966.4,
+          18983,
+          18999.5,
+          19016.6,
+          19033.2,
+          19066.3,
+          19083.1,
+          19099.6,
+          19116.2,
+          19133.3,
+          19149.7,
+          19166.4,
+          19183.3,
+          19200,
+          19232.9,
+          19250,
+          19266.3,
+          19282.9,
+          19299.5,
+          19316.3,
+          19333.4,
+          19350,
+          19366.6,
+          19383.1,
+          19399.6,
+          19416.4,
+          19433.1,
+          19449.7,
+          19466.3,
+          19482.9,
+          19499.9,
+          19516.6,
+          19533.1,
+          19549.7,
+          19566.3,
+          19599.7,
+          19616.4,
+          19633.3,
+          19649.9,
+          19666.5,
+          19683.1,
+          19699.6,
+          19716.7,
+          19733.2,
+          19749.7,
+          19766.6,
+          19783.2,
+          19799.7,
+          19816.2,
+          19833.2,
+          19849.7,
+          19866.6,
+          19883.2,
+          19899.8,
+          19916.4,
+          19933,
+          19949.5,
+          19966.3,
+          19983.3,
+          20000,
+          20016.5,
+          20033.1,
+          20049.8,
+          20066.3,
+          20082.8,
+          20100,
+          20116.6,
+          20133.2,
+          20150,
+          20166.6,
+          20183,
+          20216.4,
+          20233.3,
+          20249.9,
+          20266.4,
+          20283.3,
+          20299.9,
+          20316.6,
+          20333.1,
+          20349.6,
+          20366.2,
+          20383.2,
+          20399.7,
+          20416.6,
+          20433.3,
+          20450,
+          20466.6,
+          20483.1,
+          20499.8,
+          20516.4,
+          20533,
+          20549.6,
+          20566.2,
+          20583.3,
+          20599.8
+        ],
+        "positive_step": {
+          "n": 229,
+          "median_ms": 0.09999999403953552,
+          "p95_ms": 0.10000002384185791,
+          "min_ms": 0.09999999403953552
+        },
+        "raf_interval": {
+          "n": 120,
+          "median_ms": 16.600000000002183,
+          "p95_ms": 17.100000000002183
+        },
+        "raf_absolute_deviation": {
+          "n": 120,
+          "median_ms": 0.10000000000218279,
+          "p95_ms": 0.5
+        }
+      },
+      {
+        "positive_steps_ms": [
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791
+        ],
+        "zero_steps": 99768,
+        "negative_steps": 0,
+        "raf_timestamps_ms": [
+          20616.5,
+          20633.1,
+          20649.6,
+          20666.2,
+          20683.3,
+          20700,
+          20716.2,
+          20750,
+          20766.7,
+          20783.1,
+          20799.7,
+          20816.3,
+          20833,
+          20849.5,
+          20866.5,
+          20882.9,
+          20900,
+          20916.5,
+          20933.2,
+          20949.7,
+          20966.3,
+          20982.8,
+          21000,
+          21016.6,
+          21033.2,
+          21049.8,
+          21066.3,
+          21082.9,
+          21099.5,
+          21116.6,
+          21133.1,
+          21149.8,
+          21166.4,
+          21183.3,
+          21199.9,
+          21216.5,
+          21233.1,
+          21249.6,
+          21266.3,
+          21282.9,
+          21300,
+          21316.5,
+          21333.1,
+          21349.9,
+          21366.4,
+          21383,
+          21399.8,
+          21416.3,
+          21433.2,
+          21449.6,
+          21466.2,
+          21483.3,
+          21500,
+          21516.5,
+          21533.1,
+          21549.7,
+          21566.5,
+          21583,
+          21599.6,
+          21616.3,
+          21633,
+          21649.6,
+          21666.2,
+          21683.3,
+          21699.5,
+          21716.2,
+          21733.2,
+          21749.8,
+          21766.4,
+          21783.1,
+          21799.7,
+          21816.4,
+          21832.9,
+          21850,
+          21866.6,
+          21883.1,
+          21899.7,
+          21916.3,
+          21932.9,
+          21950,
+          21966.5,
+          21983.2,
+          21999.9,
+          22016.4,
+          22033.1,
+          22049.9,
+          22066.6,
+          22083.2,
+          22099.8,
+          22116.4,
+          22133.1,
+          22149.8,
+          22166.4,
+          22183.3,
+          22199.7,
+          22216.3,
+          22233.3,
+          22249.7,
+          22266.3,
+          22282.9,
+          22300.2,
+          22316.2,
+          22333.2,
+          22349.8,
+          22366.4,
+          22383.1,
+          22399.6,
+          22416.2,
+          22432.9,
+          22449.9,
+          22466.6,
+          22483.3,
+          22499.9,
+          22516.4,
+          22533.1,
+          22549.6,
+          22566.3,
+          22583.2,
+          22599.8,
+          22616.4,
+          22633.1
+        ],
+        "positive_step": {
+          "n": 232,
+          "median_ms": 0.09999999403953552,
+          "p95_ms": 0.10000002384185791,
+          "min_ms": 0.09999999403953552
+        },
+        "raf_interval": {
+          "n": 120,
+          "median_ms": 16.600000000002183,
+          "p95_ms": 17.099999999998545
+        },
+        "raf_absolute_deviation": {
+          "n": 120,
+          "median_ms": 0.09999999999854481,
+          "p95_ms": 0.499999999996362
+        }
+      },
+      {
+        "positive_steps_ms": [
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.29999998211860657,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.20000001788139343,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.10000002384185791,
+          0.09999999403953552,
+          0.09999999403953552,
+          0.09999999403953552
+        ],
+        "zero_steps": 99720,
+        "negative_steps": 0,
+        "raf_timestamps_ms": [
+          22683.098,
+          22699.5,
+          22716.3,
+          22733,
+          22749.6,
+          22766.6,
+          22783.2,
+          22799.8,
+          22816.4,
+          22833,
+          22849.7,
+          22866.5,
+          22883.2,
+          22900,
+          22916.6,
+          22933.2,
+          22949.7,
+          22966.3,
+          22983.3,
+          23000,
+          23016.5,
+          23033.1,
+          23049.8,
+          23066.5,
+          23083.1,
+          23099.7,
+          23116.2,
+          23132.9,
+          23149.9,
+          23166.6,
+          23183.2,
+          23199.8,
+          23216.4,
+          23233,
+          23249.5,
+          23266.5,
+          23283,
+          23299.7,
+          23316.1,
+          23333.3,
+          23349.9,
+          23366.7,
+          23383.3,
+          23399.9,
+          23416.6,
+          23433.2,
+          23449.8,
+          23466.3,
+          23482.9,
+          23500,
+          23516.5,
+          23533.1,
+          23549.7,
+          23566.2,
+          23583.3,
+          23599.9,
+          23616.6,
+          23633.2,
+          23649.9,
+          23666.5,
+          23683.1,
+          23699.7,
+          23716.5,
+          23733.1,
+          23749.8,
+          23766.3,
+          23782.9,
+          23799.5,
+          23816.2,
+          23833.1,
+          23849.6,
+          23866.6,
+          23883.2,
+          23900,
+          23916.6,
+          23933.4,
+          23949.9,
+          23966.5,
+          23983.1,
+          23999.8,
+          24016.5,
+          24033,
+          24049.5,
+          24066.6,
+          24083.2,
+          24100,
+          24116.5,
+          24133.1,
+          24149.8,
+          24166.3,
+          24183.2,
+          24199.8,
+          24216.6,
+          24233,
+          24249.5,
+          24266.6,
+          24283.2,
+          24299.9,
+          24316.4,
+          24333,
+          24349.5,
+          24366.6,
+          24382.8,
+          24399.9,
+          24416.6,
+          24432.9,
+          24450,
+          24466.6,
+          24483.2,
+          24499.7,
+          24516.4,
+          24549.9,
+          24566.6,
+          24583.3,
+          24599.9,
+          24616.5,
+          24633,
+          24649.6,
+          24666.4,
+          24682.9,
+          24699.5
+        ],
+        "positive_step": {
+          "n": 280,
+          "median_ms": 0.09999999403953552,
+          "p95_ms": 0.10000002384185791,
+          "min_ms": 0.09999999403953552
+        },
+        "raf_interval": {
+          "n": 120,
+          "median_ms": 16.600000000002183,
+          "p95_ms": 17.099999999998545
+        },
+        "raf_absolute_deviation": {
+          "n": 120,
+          "median_ms": 0.09999999999854481,
+          "p95_ms": 0.499999999996362
+        }
+      }
+    ],
+    "median_of_rounds": {
+      "positive_step": {
+        "median_ms": 0.09999999403953552,
+        "p95_ms": 0.10000002384185791,
+        "min_ms": 0.09999999403953552
+      },
+      "raf_interval": {
+        "median_ms": 16.600000000002183,
+        "p95_ms": 17.099999999998545
+      },
+      "raf_absolute_deviation": {
+        "median_ms": 0.09999999999854481,
+        "p95_ms": 0.499999999996362
+      }
+    },
+    "physical_frame_interval_ms_1000_div_hz": {
+      "60": 16.666666666666668,
+      "120": 8.333333333333334,
+      "144": 6.944444444444445
+    }
+  }
+}
